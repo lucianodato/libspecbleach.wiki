@@ -1,4 +1,4 @@
-Some of the papers consulted to develop this algorithm are
+Some of the papers and articles consulted to develop this algorithm are
 
 - **A noise-estimation algorithm for highly non-stationary environments** - Sundarrajan Rangachari and Philipos C.Loizou
 - **Adaptive whitening for improved real-time audio onset detection** - Stowell and Plumbley
