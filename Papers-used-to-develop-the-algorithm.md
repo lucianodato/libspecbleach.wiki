@@ -10,6 +10,7 @@ Some of the papers and articles consulted to develop this algorithm are
 - **Single channel speech enhancement based on masking properties of the human auditory system** - N. Virag
 - **Adaptive Time-Frequency Resolution for Analysis and Processing of Audio** - Alexey Lukin
 - **Suppression of Musical Noise Artifacts in Audio Noise Reduction by Adaptive 2D Filtering** - Alexey Lukin
+- Etc
 
 
 
