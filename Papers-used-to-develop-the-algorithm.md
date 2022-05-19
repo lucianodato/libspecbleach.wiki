@@ -11,7 +11,7 @@ Some of the papers and articles consulted to develop this algorithm are
 - **Adaptive Time-Frequency Resolution for Analysis and Processing of Audio** - Alexey Lukin
 - **Suppression of Musical Noise Artifacts in Audio Noise Reduction by Adaptive 2D Filtering** - Alexey Lukin
 - **https://www.vocal.com/noise-reduction/musical-noise/**
-- Etc
+- and many many more
 
 
 
